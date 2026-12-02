@@ -60,6 +60,14 @@ I recorded these results during the private TAFE lab. The
 The exercise ran on a single VirtualBox host. The separate Python network
 validation prototype used documentation-only inputs for its public demonstration.
 
+### FreeRADIUS recovery check
+
+After restoring the FreeRADIUS configuration from backup, I repeated the lab
+authentication test. This cropped terminal output shows the server returning
+`Access-Accept`.
+
+![Cropped terminal output showing Received Access-Accept](evidence/freeradius-recovery-access-accept.png)
+
 ## What I Learned
 
 This project connected multiple security-administration skills into one lab:
