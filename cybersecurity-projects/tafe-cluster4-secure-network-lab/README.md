@@ -40,31 +40,25 @@ controls.
 - Configured OpenVPN remote-access services and supporting firewall rules.
 - Hardened SSH administration for Linux service hosts.
 - Enabled and validated MFA/TOTP behavior in the communication workflow.
-- Created backup and restore evidence for lab services and firewall
-  configuration.
+- Verified service and firewall backup files and tested FreeRADIUS configuration
+  recovery.
 - Performed final validation of connectivity, service access, firewall blocking,
   authentication, VPN status, SSH access, and recovery evidence.
 
-## Public Evidence Approach
+## Validation results
 
-The private lab report and screenshots contain sensitive details, so the public
-portfolio version uses sanitized descriptions instead of raw evidence. A safe
-public version can include:
+I recorded these results during the private TAFE lab. The
+[sanitised topology](TOPOLOGY.md) shows the network zones in the exercise.
 
-- a redrawn topology using generic network labels;
-- a task-to-skill evidence table;
-- sanitized command examples with placeholder addresses;
-- lessons learned and defensive design notes;
-- links to original supporting tools, such as the Cluster 4 network validator.
+| Check | Observed result |
+| --- | --- |
+| Client and application access | Confirmed staff-client connectivity and access to Rocket.Chat. |
+| Firewall isolation | Confirmed the intended pfSense rules allowed required access and blocked traffic between restricted zones. |
+| Authentication and administration | Confirmed FreeRADIUS authentication, successful TOTP sign-in and SSH access from the authorised lab client. |
+| VPN and recovery | Verified OpenVPN service status and backup files. Restored the FreeRADIUS configuration from backup and retested authentication. |
 
-Do not publish raw screenshots unless they have been redacted for usernames,
-student details, browser state, internal addressing, shared secrets, passwords,
-and private lab labels.
-
-## Related Portfolio Project
-
-- [TAFE Cluster 4 Network Validation Prototype](../cluster4-network-validation):
-  supporting Python CLI for validating approved TCP services in an isolated lab.
+The exercise ran on a single VirtualBox host. The separate Python network
+validation prototype used documentation-only inputs for its public demonstration.
 
 ## What I Learned
 
